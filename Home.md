@@ -13,5 +13,6 @@
 * Ancho del código permitido: Java > Formatter > LineWrapper (90)
 * Nomenclatura paquetes inversa: es.empresa.nombrePaquete
 ## Maven
-Covertir en proyecto Maven: Configura > Covert to Maven Proyect
-Config: 
+* [Spring Initialzr](https://start.spring.io/)
+* Covertir en proyecto Maven: Configure > Covert to Maven Proyect
+* Config: pom.xml >> <dependencies> maven mysql jdbc driver, maven JSTL + taglib
