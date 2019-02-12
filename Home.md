@@ -43,3 +43,10 @@
  * Guarda automaticamente la sesión
  * Botón desconectar > <sec:authorize+"isAuth..."
  * UsusarioDetails + sesion de usuario
+## Anotaciones
+### DaoImpl
+ * Cabecera > @Repository
+ * Cuerpo > @AutoWired SessionFactory
+### svcImpl
+ * Cabecera > @Service , @Transactional
+ * Cuerpo > @AutoWired dao , BBDD update > @Transactional(...)
