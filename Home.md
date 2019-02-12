@@ -16,3 +16,7 @@
 * [Spring Initialzr](https://start.spring.io/)
 * Covertir en proyecto Maven: Configure > Covert to Maven Proyect
 * Config: pom.xml >> <dependencies> maven mysql jdbc driver, maven JSTL + taglib
+* Recuperar config: Maven > Update
+## Plugin GIT Eclipse
+* Windows > Perspective > GIT > Clone
+* Proyect > Team > Share Proyect > Commit and Push
