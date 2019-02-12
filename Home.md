@@ -20,3 +20,10 @@
 ## Plugin GIT Eclipse
 * Windows > Perspective > GIT > Clone
 * Proyect > Team > Share Proyect > Commit and Push
+## App Web (servidor Tomcat NO incrustado)
+* TomCat: Window > Preferences > Server > Runtime envir. > Add TomCat
+### Dynamic Web Project
+ * src > new Servlet
+ * webContent > new JSP
+ * Propiedades > Target Runtime > TomCat
+ * Window > WebBrowser
