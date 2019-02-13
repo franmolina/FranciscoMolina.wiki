@@ -1,5 +1,6 @@
 # Java SPRING MVC
 ## Eclipse Shortcuts
+* syso + Ctrl + SpaceBar
 * Format: Ctrl + Shift + F
 * Rename: Alt + Shift + R
 * Imports: Ctrl + Shift + O
@@ -10,7 +11,7 @@
 ## Eclipse Config
 * Eclipse Oxygen Java EE Developers + JDK8
 * TomCat 64 bits 9.0.13 (si no se usa Spring Boot)
-* Ancho del código permitido: Java > Formatter > LineWrapper (90)
+* Ancho del código permitido: Ctrl+Shift+F > Java > Formatter > LineWrapper (90)
 * Nomenclatura paquetes inversa: es.empresa.nombrePaquete
 ## Maven
 * [Spring Initialzr](https://start.spring.io/)
@@ -68,4 +69,16 @@
 3. Servicios
 4. DAO (anotaciones @)
 5. BBDD
-
+## Fonts
+https://sourcefoundry.org/hack/
+## Eclipse plugins
+* Darkest Dark Theme
+* Eclipse Java EE Developer
+## Tips
+* equal siempre para objetos
+* String son inmutables
+* Debug > Show View > Expressions
+* Operador ternario: (isOk() ? "si" : "no");
+* Fechas: SimpleDateFormat https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html
+* MySQL DateFormat: yyyy-MM-dd HH:mm:ss
+* Lanzar excepciones desde el nivel más bajo y capturarlas en el controlador.
