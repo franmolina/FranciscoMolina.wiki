@@ -51,7 +51,13 @@
  * Cabecera > @Service , @Transactional
  * Cuerpo > @AutoWired dao , BBDD update > @Transactional(...)
 ## Enlaces
-
-## MVC
-
+https://www.w3schools.com/
+https://jqueryui.com/
+https://getbootstrap.com/docs/4.1/getting-started/introduction/
+## MVC y Validaciones
+1. Vista (HTML5 y JavaScript)
+2. Controlador (jpa validator > DAO)
+3. Servicios
+4. DAO (anotaciones @)
+5. BBDD
 
