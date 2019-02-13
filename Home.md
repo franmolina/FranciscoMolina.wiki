@@ -13,6 +13,16 @@
 * TomCat 64 bits 9.0.13 (si no se usa Spring Boot)
 * Ancho del código permitido: Ctrl+Shift+F > Java > Formatter > LineWrapper (90)
 * Nomenclatura paquetes inversa: es.empresa.nombrePaquete
+## MySQL Config & BBDD (dependecies 5.1.47)
+* Workbench Community
+* Custom > MySQLServers
+* App > WorkBench
+* CHAR > Datos con la misma longitud siempre vs VARCHAR > Datos Dinámicos
+* TIMESTAMPS > fecha y hora actual
+* Guardar ficheros > url
+* Clave > Id. autonumérico
+* Paginación > LIMIT 5,3 (fila 5, cantidad 3)
+* Insertar fechas en BBDD > java.mysql.date (java.util.date en otro caso)
 ## Maven
 * [Spring Initialzr](https://start.spring.io/)
 * Covertir en proyecto Maven: Configure > Covert to Maven Proyect
@@ -48,6 +58,12 @@
 ### DaoImpl
  * Cabecera > @Repository
  * Cuerpo > @AutoWired SessionFactory
+### ModeloImpl
+ * Clave @Id @GeneratedValue(strategy = GenerationType.IDENTITY)
+ * @ManyToOne obligatorio + nombre columna en la tabla @JoinColumn(name = "idCategoria", nullable = false)
+ * @OneToMany(fetch = FetchType.LAZY, mappedBy = "juego") nombre atributo en la otra clase + private Set<Analisis> analisis;
+ * @Transient columna que no esta en la BBDD
+ * @Formula campos calculados
 ### ServiceImpl
  * Cabecera > @Service , @Transactional
  * Cuerpo > @AutoWired dao , BBDD update > @Transactional(...)
@@ -82,3 +98,4 @@ https://sourcefoundry.org/hack/
 * Fechas: SimpleDateFormat https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html
 * MySQL DateFormat: yyyy-MM-dd HH:mm:ss
 * Lanzar excepciones desde el nivel más bajo y capturarlas en el controlador.
+* Utilizar clases Wrapper > Integer, Double...
