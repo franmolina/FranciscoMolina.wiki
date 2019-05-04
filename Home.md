@@ -13,6 +13,8 @@
 * TomCat 64 bits 9.0.13 (si no se usa Spring Boot)
 * Ancho del código permitido: Ctrl+Shift+F > Java > Formatter > LineWrapper (90)
 * Nomenclatura paquetes inversa: es.empresa.nombrePaquete
+* Java Editor Text Font: Hack 14
+* Terminal Text Font: Hack 14
 ## MySQL Config & BBDD (dependecies 5.1.47)
 * Workbench Community
 * Custom > MySQLServers
@@ -25,7 +27,7 @@
 * Insertar fechas en BBDD > java.mysql.date (java.util.date en otro caso)
 ## Maven
 * [Spring Initialzr](https://start.spring.io/)
-* Covertir en proyecto Maven: Configure > Covert to Maven Proyect
+* Convertir en proyecto Maven: Configure > Covert to Maven Proyect
 * Config: pom.xml >> https://mvnrepository.com/ <dependencies> maven mysql jdbc driver, maven JSTL + taglib
 * Recuperar config: Maven > Update
 ## Plugin GIT Eclipse
