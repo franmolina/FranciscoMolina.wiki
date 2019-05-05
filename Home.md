@@ -15,6 +15,7 @@
 * Nomenclatura paquetes inversa: es.empresa.nombrePaquete
 * Java Editor Text Font: Hack 14
 * Terminal Text Font: Hack 14
+* Winaero Tweaker -> Message Font Hack 9 (Tree Explorer, Tabs,...)
 ## MySQL Config & BBDD (dependecies 5.1.47)
 * Workbench Community
 * Custom > MySQLServers
