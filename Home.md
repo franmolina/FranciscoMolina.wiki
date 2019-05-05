@@ -84,7 +84,7 @@
 * https://codepen.io/#
 ## MVC y Validaciones
 1. Vista (HTML5 y JavaScript)
-2. Controlador (jpa validator > DAO)
+2. Controlador [(jpa validator > DAO)](https://www.baeldung.com/javax-validation)
 3. Servicios
 4. DAO (anotaciones @)
 5. BBDD
