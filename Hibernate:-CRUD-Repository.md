@@ -1,5 +1,6 @@
 ## Crud Repository
 * https://docs.spring.io/spring-data/commons/docs/current/api/org/springframework/data/repository/CrudRepository.html
+
 Nota: se pueden crear consultas personalizadas como las HQL.
 ## Ejemplos
 
