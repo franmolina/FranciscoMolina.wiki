@@ -32,7 +32,8 @@ El Fetch puede ser LAZY o EAGER. Cuando es LAZY y se quiere obtener la lista de 
 			throw new ServiceException(e);
 		}
 		return res;
-	}
+	}  
+> By default, the JPA @ManyToOne and @OneToOne annotations are fetched EAGERly, while the @OneToMany and @ManyToMany relationships are considered LAZY. This is the default strategy, and Hibernate doesn't magically optimize your object retrieval, it only does what is instructed to do.  
 ### Otras anotaciones 
 	@Column(nullable = false, unique = true, length = 45)  
   
