@@ -6,6 +6,7 @@
 	sessionFactory.getCurrentSession().save(juego);
 	sessionFactory.getCurrentSession().delete(juego);
 	sessionFactory.getCurrentSession().update(juego);
+	sessionFactory.getCurrentSession().saveOrUpdate(usuario);
 	res = (Juego) sessionFactory.getCurrentSession().get(Juego.class,idJuego);
 
 ***
@@ -27,4 +28,11 @@
 	hql += " ORDER BY j.titulo";
 	res = sessionFactory.getCurrentSession().createQuery(hql)
 		.setParameter("titulo", juego.getTitulo()).getResultList();
-					
+	
+***
+	String hql = "FROM Usuario u "
+		+ "WHERE u.nombreUsuario =:nombreUsuario "
+		+ "AND u.contrasena =:contrasena ";
+	res = (Usuario) sessionFactory.getCurrentSession().createQuery(hql)
+		.setParameter("nombreUsuario", nombreUsuario)
+		.setParameter("contrasena", contrasena).uniqueResult();
