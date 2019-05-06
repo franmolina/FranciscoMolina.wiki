@@ -17,11 +17,14 @@
 
 	String hql = "FROM Juego j WHERE j.titulo LIKE concat('%',:titulo,'%')";
 	if (juego.getCategoria().getIdCategoria() != null) {
-		hql += " AND j.categoria.idCategoria = "+ juego.getCategoria().getIdCategoria();			
+		hql += " AND j.categoria.idCategoria = "
+			+ juego.getCategoria().getIdCategoria();			
 			}
 	if (juego.getPlataforma().getIdPlataforma() != null) {
-		hql += " AND j.plataforma.idPlataforma = "+ juego.getPlataforma().getIdPlataforma();		
+		hql += " AND j.plataforma.idPlataforma = "
+			+ juego.getPlataforma().getIdPlataforma();		
 			}
 	hql += " ORDER BY j.titulo";
-	res = sessionFactory.getCurrentSession().createQuery(hql).setParameter("titulo", juego.getTitulo()).getResultList();
+	res = sessionFactory.getCurrentSession().createQuery(hql)
+		.setParameter("titulo", juego.getTitulo()).getResultList();
 					
