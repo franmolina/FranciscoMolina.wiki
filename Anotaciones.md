@@ -16,8 +16,23 @@ Anotación obligatoria + nombre columna en la tabla
  ### Relación uno a muchos
 	private Set<Analisis> analisis;
 	@OneToMany(fetch = FetchType.LAZY, mappedBy = "juego")
-Anotación opcional + nombre atributo en la otra clase  
-El Fetch puede ser LAZY o EAGER
+Anotación opcional + nombre atributo en la otra clase.  
+El Fetch puede ser LAZY o EAGER. Cuando es LAZY y se quiere obtener la lista de objetos, se debe inicializar desde el servicio:  
+
+	@Override
+	public Juego buscar(Integer idJuego, boolean fetch)
+			throws ServiceException {
+		Juego res = null;
+		try {
+			res = dao.findById(idJuego);
+			if (fetch) {
+				Hibernate.initialize(res.getAnalisis());
+			}
+		} catch (DaoException e) {
+			throw new ServiceException(e);
+		}
+		return res;
+	}
 ### Otras anotaciones 
 	@Column(nullable = false, unique = true, length = 45)  
   
