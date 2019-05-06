@@ -4,19 +4,31 @@
 	@Table(name = "juego")
 	public class Juego {...}
 ## Cuerpo
-### Clave primaria
+### Clave primaria  
 	@Id  
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	//Getters y Setters
- ### Relación muchos a uno (anotación obligatoria + nombre columna en la tabla)
-	@ManyToOne
-	@JoinColumn(name = "idCategoria", nullable = false)
-	//Getters y Setters
- * Relación uno a muchos (anotación opcional + nombre atributo en la otra clase)
+### Relación muchos a uno  
+ 	@ManyToOne  
+	@JoinColumn(name = "idCategoria", nullable = false)  
+	//Getters y Setters 
+Anotación obligatoria + nombre columna en la tabla 
+ ### Relación uno a muchos
 	private Set<Analisis> analisis;
 	@OneToMany(fetch = FetchType.LAZY, mappedBy = "juego")
- * @Transient columna que no esta en la BBDD
- * @Formula campos calculados
+Anotación opcional + nombre atributo en la otra clase  
+El Fetch puede ser LAZY o EAGER
+### Otras anotaciones 
+	@Transient //variable que no esta en la BBDD
+	@Formula //campos calculados (avg)
+	@NotEmpty
+	@NotNull
+	@Size(min = 3, max = 45)
+	@Column(nullable = false, unique = true, length = 45)
+	@Email(regexp = ".+@.+\\..+")
+	@Temporal(TemporalType.TIME)
+	@Temporal(TemporalType.DATE)
+	@Temporal(TemporalType.TIMESTAMP)
 # DaoImpl
 ## Cabecera
 	@Repository
