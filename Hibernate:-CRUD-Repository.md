@@ -5,8 +5,12 @@
 	Usuario findByNombreUsuarioAndContrasena(String nombreUsuario, String contrasena);
 	boolean existsByUsuarioAndJuego(Usuario usuario, Juego juego);
 
+***
+
 	@Query("SELECT CEILING(AVG(a.nota)) FROM Analisis a WHERE a.juego.idJuego = ?1")
 	Integer avg(int idJuego);
+
+***
 
 	/*
 	 * Nota: Necesito diferentes métodos de búsqueda ya que por ahora no se
@@ -21,5 +25,6 @@
 	Iterable<Juego> findByTituloContainingAndPlataformaAndCategoriaOrderByTitulo(
 			String titulo, Plataforma plataforma, Categoria categoria);
 
+***
+
 	List<JuegoUsuario> findByUsuarioOrderByJuegoTitulo(Usuario usuario);
-	boolean existsByUsuarioAndJuego(Usuario usuario, Juego juego);
