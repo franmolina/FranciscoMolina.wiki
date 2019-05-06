@@ -19,16 +19,24 @@ Anotación obligatoria + nombre columna en la tabla
 Anotación opcional + nombre atributo en la otra clase  
 El Fetch puede ser LAZY o EAGER
 ### Otras anotaciones 
+	@Column(nullable = false, unique = true, length = 45)  
+  
 	@Transient //variable que no esta en la BBDD
 	@Formula //campos calculados (avg)
+  
 	@NotEmpty
 	@NotNull
-	@Size(min = 3, max = 45)
-	@Column(nullable = false, unique = true, length = 45)
+  
+	@Size(min = 3, max = 45) //String
+	@Range(min = 0, max = 100) //Integer
+  
 	@Email(regexp = ".+@.+\\..+")
+  
 	@Temporal(TemporalType.TIME)
 	@Temporal(TemporalType.DATE)
 	@Temporal(TemporalType.TIMESTAMP)
+  
+	@OrderBy("fechaAlta DESC")
 # DaoImpl
 ## Cabecera
 	@Repository
