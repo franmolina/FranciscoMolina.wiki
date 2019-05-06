@@ -27,8 +27,10 @@ El Fetch puede ser LAZY o EAGER
 	@NotEmpty
 	@NotNull
   
-	@Size(min = 3, max = 45) //String
-	@Range(min = 0, max = 100) //Integer
+	@Size(min = 3, max = 45) //String,collections,...
+	@Range(min = 0, max = 100) //Integer,...
+  	@Min(2) //Integer,...
+	@Max(10) //Integer,...
   
 	@Email(regexp = ".+@.+\\..+")
   
@@ -36,7 +38,9 @@ El Fetch puede ser LAZY o EAGER
 	@Temporal(TemporalType.DATE)
 	@Temporal(TemporalType.TIMESTAMP)
   
-	@OrderBy("fechaAlta DESC")
+	@OrderBy("fechaAlta DESC")  
+[Java Bean Validation Basics](https://www.baeldung.com/javax-validation)  
+[Bean Validation Specification](https://beanvalidation.org/2.0/spec/#builtinconstraints)
 # DaoImpl
 ## Cabecera
 	@Repository
