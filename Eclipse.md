@@ -16,3 +16,9 @@
 * Java Editor Text Font: Hack 14
 * Terminal Text Font: Hack 14
 * Winaero Tweaker -> Message Font Hack 9 (Tree Explorer, Tabs,...)
+## Eclipse plugins
+* Darkest Dark Theme
+* Eclipse Java EE Developer
+## GIT Eclipse
+* Windows > Perspective > GIT > Clone
+* Proyect > Team > Share Proyect > Commit and Push
