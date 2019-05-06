@@ -8,8 +8,12 @@
 	sessionFactory.getCurrentSession().update(juego);
 	res = (Juego) sessionFactory.getCurrentSession().get(Juego.class,idJuego);
 
+***
+
 	String hql = "FROM Juego j ORDER BY j.titulo";
 	res = sessionFactory.getCurrentSession().createQuery(hql).list();
+
+***
 
 	String hql = "FROM Juego j WHERE j.titulo LIKE concat('%',:titulo,'%')";
 	if (juego.getCategoria().getIdCategoria() != null) {
