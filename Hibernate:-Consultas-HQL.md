@@ -36,3 +36,9 @@
 	res = (Usuario) sessionFactory.getCurrentSession().createQuery(hql)
 		.setParameter("nombreUsuario", nombreUsuario)
 		.setParameter("contrasena", contrasena).uniqueResult();
+
+***
+	String hql = "SELECT CEILING(AVG(a.nota)) FROM Analisis a WHERE a.juego.idJuego = "
+		+ idJuego;
+	res = (Integer) sessionFactory.getCurrentSession().createQuery(hql)
+		.uniqueResult();
