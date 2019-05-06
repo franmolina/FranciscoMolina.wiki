@@ -25,6 +25,11 @@ https://beanvalidation.org/2.0/spec/#builtinconstraints
 * http://google.github.io/material-design-icons/
 * https://stackoverflow.com/
 * https://codepen.io/#
-## Fonts
-https://sourcefoundry.org/hack/
+## Fuentes
+Ajustar ClearType
+* [Hack Font](https://sourcefoundry.org/hack/)
+* [DejaVu Sans Mono](https://dejavu-fonts.github.io/)
+* Consolas
+* [Source Code Pro](https://github.com/adobe-fonts/source-code-pro/releases/tag/variable-fonts)
+* 
 
