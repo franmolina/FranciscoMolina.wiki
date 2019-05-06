@@ -8,8 +8,7 @@
 
 ## MVC y Validaciones
 1. Vista (HTML5 y JavaScript)
-2. Controlador [(jpa validator > DAO)](https://www.baeldung.com/javax-validation)
-https://beanvalidation.org/2.0/spec/#builtinconstraints
+2. Controlador [jpa validator > DAO)
 3. Servicios
 4. DAO (anotaciones @)
 5. BBDD
