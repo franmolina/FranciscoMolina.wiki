@@ -7,6 +7,7 @@
 ## DaoImpl
 ### Cabecera
 	@Repository
+	public class JuegoDaoImpl implements JuegoDao {...}
 ### Cuerpo
 	@Autowired
 	private SessionFactory sessionFactory;
