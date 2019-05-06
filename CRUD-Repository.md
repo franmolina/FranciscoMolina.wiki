@@ -1,3 +1,5 @@
+## Enlaces
+* https://docs.spring.io/spring-data/commons/docs/current/api/org/springframework/data/repository/CrudRepository.html
 ## Ejemplos
 
 	Usuario findByNombreUsuarioAndContrasena(String nombreUsuario, String contrasena);
