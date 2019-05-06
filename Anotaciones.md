@@ -1,9 +1,9 @@
-## ModeloImpl
-###Cabecera
+# ModeloImpl
+## Cabecera
 	@Entity
 	@Table(name = "juego")
 	public class Juego {...}
-###Cuerpo
+## Cuerpo
  * Clave primaria
 	@Id  
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -17,19 +17,19 @@
 	@OneToMany(fetch = FetchType.LAZY, mappedBy = "juego")
  * @Transient columna que no esta en la BBDD
  * @Formula campos calculados
-## DaoImpl
-### Cabecera
+# DaoImpl
+## Cabecera
 	@Repository
 	public class JuegoDaoImpl implements JuegoDao {...}
-### Cuerpo
+## Cuerpo
 	@Autowired
 	private SessionFactory sessionFactory;
-## ServiceImpl
-### Cabecera
+# ServiceImpl
+## Cabecera
 	@Service  
 	@Transactional
 	public class JuegoSvcImpl implements JuegoSvc {...}
-### Cuerpo
+## Cuerpo
 	@Autowired
 	private JuegoDao dao;
 
