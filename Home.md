@@ -31,5 +31,4 @@ Ajustar ClearType
 * [DejaVu Sans Mono](https://dejavu-fonts.github.io/)
 * Consolas
 * [Source Code Pro](https://github.com/adobe-fonts/source-code-pro/releases/tag/variable-fonts)
-* 
 
