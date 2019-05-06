@@ -8,5 +8,14 @@
  * @Transient columna que no esta en la BBDD
  * @Formula campos calculados
 ## ServiceImpl
- * Cabecera > @Service , @Transactional
- * Cuerpo > @AutoWired dao , BBDD update > @Transactional(...)
+### Cabecera
+@Service  
+@Transactional
+### Cuerpo
+	@Autowired
+	private JuegoDao dao;
+
+	@Transactional(propagation = Propagation.REQUIRED, rollbackFor = Exception.class)
+	public void guardar(Juego juego) throws ServiceException {
+		//@Transactional para operaciones que modifiquen la base de datos
+	}
