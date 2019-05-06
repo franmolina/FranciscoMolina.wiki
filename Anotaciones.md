@@ -4,11 +4,11 @@
 	@Table(name = "juego")
 	public class Juego {...}
 ## Cuerpo
- * Clave primaria
+### Clave primaria
 	@Id  
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	//Getters y Setters
- * Relación muchos a uno (anotación obligatoria + nombre columna en la tabla)
+ ### Relación muchos a uno (anotación obligatoria + nombre columna en la tabla)
 	@ManyToOne
 	@JoinColumn(name = "idCategoria", nullable = false)
 	//Getters y Setters
