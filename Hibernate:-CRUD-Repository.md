@@ -2,9 +2,9 @@
 [Interface CrudRepository<T,ID>](https://docs.spring.io/spring-data/commons/docs/current/api/org/springframework/data/repository/CrudRepository.html)  
 Nota: se pueden crear consultas personalizadas como las HQL.
 ## Ejemplos
-### Clase
+### Cabecera
 	public interface JuegoDao extends CrudRepository<Juego, Integer> {...}
-### Funciones
+### Cuerpo
 	Usuario findByNombreUsuarioAndContrasena(String nombreUsuario, String contrasena);
 	boolean existsByUsuarioAndJuego(Usuario usuario, Juego juego);
 
