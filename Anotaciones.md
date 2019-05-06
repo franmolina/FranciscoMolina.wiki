@@ -9,8 +9,9 @@
  * @Formula campos calculados
 ## ServiceImpl
 ### Cabecera
-@Service  
-@Transactional
+	@Service  
+	@Transactional
+	public class JuegoSvcImpl implements JuegoSvc {...}
 ### Cuerpo
 	@Autowired
 	private JuegoDao dao;
