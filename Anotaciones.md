@@ -19,7 +19,13 @@
 	@Autowired
 	private JuegoDao dao;
 
+	//@Transactional para operaciones que modifiquen la base de datos
 	@Transactional(propagation = Propagation.REQUIRED, rollbackFor = Exception.class)
-	public void guardar(Juego juego) throws ServiceException {
-		//@Transactional para operaciones que modifiquen la base de datos
+	@Override
+	public void modificar(Juego juego) throws ServiceException {
+		try {
+			dao.update(juego);
+		} catch (DaoException e) {
+			throw new ServiceException(e);
+		}
 	}
