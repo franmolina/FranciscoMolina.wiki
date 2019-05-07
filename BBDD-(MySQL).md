@@ -13,6 +13,11 @@
 * Paginación > **LIMIT** 5,3 (fila 5, cantidad 3)
 ## Java
 * Insertar fechas en BBDD > java.**mysql**.date (java.**util**.date en otro caso)
+`<form:input path="fechaLanzamiento" value="${fechaLanzamiento}" **type="date"** required="required" />`
+Date tiene el formato YYYY-MM-DD
+				
+
+
 ## Claves primarias 
 * Clave PK> Id. autonumérico AI,Not Null NN
 ## Claves foráneas
