@@ -1,4 +1,5 @@
 ## Tips
+* Usar codificación UTF-8 para evitar problemas con caracteres especiales
 * equal siempre para objetos
 * String son inmutables
 * Debug > Show View > Expressions
