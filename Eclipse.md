@@ -2,10 +2,11 @@
 ## Shortcuts
 * syso + Ctrl + SpaceBar
 * Format: Ctrl + Shift + F
-* Rename: Alt + Shift + R
 * Imports: Ctrl + Shift + O
+* Rename: Alt + Shift + R
 * Comments: Ctrl + 7
-* JavaDoc: /** + Enter
+### JavaDoc 
+* /** + Enter
 * {@link Class}
 * {@code true}
 ## Config
