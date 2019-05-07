@@ -5,6 +5,7 @@
 * Imports: Ctrl + Shift + O
 * Rename: Alt + Shift + R
 * Comments: Ctrl + 7
+* Search: Ctrl + H (busca o reemplaza cualquier texto en el proyecto o workspace)
 ### JavaDoc 
 * /** + Enter
 * {@link Class}
