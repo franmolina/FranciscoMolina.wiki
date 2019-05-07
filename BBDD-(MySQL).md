@@ -12,7 +12,7 @@
 ## SQL
 * Paginación > **LIMIT** 5,3 (fila 5, cantidad 3)
 ## Java
-* Insertar fechas en BBDD > java.**mysql**.date (java.**util**.date en otro caso)
+* **JDBC**(sólo): Insertar fechas en BBDD > java.**mysql**.date (java.**util**.date en otro caso)
 ### Insertando una fecha desde un formulario
 	@InitBinder  
 	private void initBinder(WebDataBinder binder) {  
