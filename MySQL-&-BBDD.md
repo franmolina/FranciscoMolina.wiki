@@ -1,4 +1,4 @@
-## MySQL Config & BBDD (dependecies 5.1.47)
+## MySQL Config & BBDD (dependencies 5.1.47)
 * Workbench Community
 * Custom > MySQLServers
 * App > WorkBench
