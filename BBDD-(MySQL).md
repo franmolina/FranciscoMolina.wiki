@@ -14,7 +14,7 @@
 ## Java
 * Insertar fechas en BBDD > java.**mysql**.date (java.**util**.date en otro caso)
 ## Claves primarias 
-* Clave > Id. autonumérico
+* Clave PK> Id. autonumérico AI,Not Null NN
 ## Claves foráneas
 **[JUEGO]>-----[CATEGORIA]**  
 La tabla juego contiene el atributo **idCategoria** de tipo INT(11).  
