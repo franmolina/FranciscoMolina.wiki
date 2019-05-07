@@ -22,6 +22,9 @@
 	}
 El formulario devuelve un String cuyo formato de fecha es yyyy-MM-dd.  
 `<form:input path="fechaLanzamiento" value="${fechaLanzamiento}" **type="date"** />`  
+### Mostrar una fecha
+	<fmt:formatDate value="${juego.fechaLanzamiento}" pattern="dd-MM-yyyy" />
+	<fmt:formatDate value="${item.fechaAlta}" pattern="dd-MM-yyyy HH:mm:ss" />
 ### Uso de SimpleDateFormat
 	java.util.Date dt = new java.util.Date();
 	java.text.SimpleDateFormat sdf = new java.text.SimpleDateFormat("yyyy-MM-dd HH:mm:ss");
