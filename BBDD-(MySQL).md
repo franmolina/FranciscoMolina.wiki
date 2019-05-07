@@ -1,9 +1,14 @@
 # Bases de Datos
-## Tipos de Datos
+## Tipos de Datos comunes
 * **INT** 
 * **CHAR** > Datos con la misma longitud siempre vs **VARCHAR** > Datos Dinámicos
 * **TEXT** > Descripciones o textos largos y url de ficheros
-* **TIMESTAMPS**> fecha y hora actual
+* **DATE**
+* **TIME**
+* **DATETIME**>  considera valores de fecha y hora en formato:'YYYY-MM-DD HH:MM:SS', el rango soportado: '1000-01-01 00:00:00' a '9999-12-31 23:59:59'
+* **TIMESTAMPS**>  También considera valores fecha y hora pero tiene un rango de '1970-01-01 00:00:01' UTC a '2038-01-19 03:14:07' UTC.
+
+
 ## SQL
 * Paginación > **LIMIT** 5,3 (fila 5, cantidad 3)
 ## Java
