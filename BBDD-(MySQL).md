@@ -14,7 +14,7 @@
 **[JUEGO]>-----[CATEGORIA]**  
 La tabla juego contiene el atributo **idCategoria** de tipo INT(11).  
 Se añade la clave foránea **FK_juego_idCategoria** que referencia a la tabla **CATEGORIA**.  
-La columna idCategoria de **JUEGO** se referencia con la columna **idCategoria** de la tabla **CATEGORIA**.  
+La columna **idCategoria** de **JUEGO** se referencia con la columna **idCategoria** de la tabla **CATEGORIA**.  
 La relación puede ser **RESTRICT** (no se permtien eliminar valores referenciados) o **CASCADE** (se eliminan todos los valores referenciados).
 ## Otros
 
