@@ -25,3 +25,4 @@
 ## Debug
 
 ## Javadocs
+[Añadir javaDocs mediante Maven (Hibernate, etc)](https://github.com/franmolina/FranciscoMolina/wiki/Maven#a%C3%B1adir-javadocs-mediante-maven)
