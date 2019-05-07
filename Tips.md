@@ -1,7 +1,7 @@
 ## Tips
-* Usar codificación UTF-8 para evitar problemas con caracteres especiales
-* equal siempre para objetos
-* String son inmutables
+* Usar codificación **UTF-8** para evitar problemas con caracteres especiales
+* **equal** siempre para objetos
+* **String** son inmutables
 * Operador ternario: (isOk() ? "si" : "no");
 * Fechas: SimpleDateFormat https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html
 * MySQL DateFormat: yyyy-MM-dd HH:mm:ss
