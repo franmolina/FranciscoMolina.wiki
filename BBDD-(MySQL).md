@@ -7,7 +7,7 @@
 * **TIME**
 * **DATETIME**>  considera valores de fecha y hora en formato:'YYYY-MM-DD HH:MM:SS', el rango soportado: '1000-01-01 00:00:00' a '9999-12-31 23:59:59'
 * **TIMESTAMPS**>  También considera valores fecha y hora pero tiene un rango de '1970-01-01 00:00:01' UTC a '2038-01-19 03:14:07' UTC.
-
+* Por defecto se pueden inicializar como **CURRENT_TIMESTAMP**
 
 ## SQL
 * Paginación > **LIMIT** 5,3 (fila 5, cantidad 3)
