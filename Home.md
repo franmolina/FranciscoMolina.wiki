@@ -18,6 +18,7 @@
 * https://spring.io/
 * [Spring Initialzr](https://start.spring.io/)
 * https://docs.oracle.com/javase/8/docs/api/
+* http://docs.jboss.org/hibernate/core/3.6/javadocs/
 * https://www.w3schools.com/
 * https://jqueryui.com/
 * https://getbootstrap.com/docs/4.1/getting-started/introduction/
