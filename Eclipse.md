@@ -24,7 +24,7 @@
 * Windows > Perspective > GIT > Clone
 * Proyect > Team > Share Proyect > Commit and Push
 ## Debug
-
+* Debug > Show View > Expressions
 ## Javadocs
-[Añadir javaDocs mediante Maven (Hibernate, etc)](https://github.com/franmolina/FranciscoMolina/wiki/Maven#a%C3%B1adir-javadocs-mediante-maven)  
-[Añadir javaDocs de otra forma (Hibernate)](http://milindapro.blogspot.com/2011/10/add-hibernate-javadoc-to-eclipse.html)
+* [Añadir javaDocs mediante Maven (Hibernate, etc)](https://github.com/franmolina/FranciscoMolina/wiki/Maven#a%C3%B1adir-javadocs-mediante-maven)  
+* [Añadir javaDocs de otra forma (Hibernate)](http://milindapro.blogspot.com/2011/10/add-hibernate-javadoc-to-eclipse.html)
