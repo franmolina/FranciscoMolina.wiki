@@ -20,7 +20,7 @@
 		binder.registerCustomEditor(Date.class,  
 				new CustomDateEditor(dateFormat, false));  
 	}
-Necesito transformar la fecha desde el controlador.
+El formulario devuelve un String cuyo formato de fecha es yyyy-MM-dd.
 `<form:input path="fechaLanzamiento" value="${fechaLanzamiento}" **type="date"** />`  
 
 
