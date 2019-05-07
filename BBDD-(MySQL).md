@@ -14,14 +14,14 @@
 ## Java
 * Insertar fechas en BBDD > java.**mysql**.date (java.**util**.date en otro caso)
 ### Insertando una fecha desde un formulario
-`<form:input path="fechaLanzamiento" value="${fechaLanzamiento}" **type="date"** required="required" />`  
-Necesito transformar la fecha:
-	@InitBinder
+`<form:input path="fechaLanzamiento" value="${fechaLanzamiento}" **type="date"** />`  
+Necesito transformar la fecha desde el controlador:
+	`@InitBinder
 	private void initBinder(WebDataBinder binder) {
 		SimpleDateFormat dateFormat = new SimpleDateFormat("yyyy-MM-dd");
 		binder.registerCustomEditor(Date.class,
 				new CustomDateEditor(dateFormat, false));
-	}
+	}`
 				
 
 
