@@ -1,8 +1,9 @@
 # Bases de Datos
 ## Tipos de Datos
+* **INT** 
 * **CHAR** > Datos con la misma longitud siempre vs **VARCHAR** > Datos Dinámicos
-* **TIMESTAMPS **> fecha y hora actual
-* Guardar ficheros > url
+* **TEXT** > Descripciones o textos largos y url de ficheros
+* **TIMESTAMPS**> fecha y hora actual
 ## SQL
 * Paginación > **LIMIT** 5,3 (fila 5, cantidad 3)
 ## Java
@@ -10,7 +11,8 @@
 ## Claves primarias 
 * Clave > Id. autonumérico
 ## Claves foráneas
-
+[JUEGO]>-----[CATEGORIA]
+La tabla juego contiene el atributo idCategoria.
 ## Otros
 
 
