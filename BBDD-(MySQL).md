@@ -20,9 +20,12 @@
 		binder.registerCustomEditor(Date.class,  
 				new CustomDateEditor(dateFormat, false));  
 	}
-El formulario devuelve un String cuyo formato de fecha es yyyy-MM-dd.
+El formulario devuelve un String cuyo formato de fecha es yyyy-MM-dd.  
 `<form:input path="fechaLanzamiento" value="${fechaLanzamiento}" **type="date"** />`  
-
+### Uso de SimpleDateFormat
+	java.util.Date dt = new java.util.Date();
+	java.text.SimpleDateFormat sdf = new java.text.SimpleDateFormat("yyyy-MM-dd HH:mm:ss");
+	String currentTime = sdf.format(dt);
 
 				
 
