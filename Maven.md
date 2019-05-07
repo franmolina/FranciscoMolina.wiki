@@ -9,4 +9,4 @@
 2. Maven > Update Project   
 ![](https://i.stack.imgur.com/CNUBh.png)
 * Maven dependecias > Buscar libreria hibernate jpa 2.1 > Maven > Download Javadoc
-## [Añadir javaDocs de otra forma (Hibernate)](http://milindapro.blogspot.com/2011/10/add-hibernate-javadoc-to-eclipse.html)
+
