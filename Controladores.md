@@ -1,7 +1,10 @@
 # Cabecera
 	@Controller  
 	@SessionAttributes({ LoginInterceptor.ATT_USER }) //Si es necesario
-## Ejemplo usando atributo de sesión
+# Tips
+	@RequestParam(required = false) String juegoModificado //RequestParam opcional
+# Ejemplos
+## Uso de atributo de sesión para guardar un juego de un usuario
 	@RequestMapping(value = "{idJuego}/juego/usuario/save", method = RequestMethod.GET)
 	public String view(
 		@ModelAttribute(LoginInterceptor.ATT_USER) Usuario usuario,
@@ -20,6 +23,39 @@
 			model.addAttribute(ATT_EXITO,messages.getMessage("mensaje.exito.agregar",
 				new Object[] { juego.getTitulo() }, locale));
 			return SUCCESS;
+		} catch (Exception e) {
+			model.addAttribute(ATT_ERROR, e);
+			return ERROR;
+		}
+	}
+## Listar juegos
+	@RequestMapping(value = "/juego/list")
+	public String execute(
+			@RequestParam(required = false) String juegoModificado, Model model,
+			Locale locale) {
+		try {
+			if (juegoModificado != null) {
+				model.addAttribute(ATT_EXITO,
+						messages.getMessage("mensaje.exito",
+								new Object[] { juegoModificado }, locale));
+			}
+			model.addAttribute(ATT_LISTA, svc.listar());
+			return CARGAR_TIPOS;
+		} catch (Exception e) {
+
+			model.addAttribute(ATT_ERROR, e);
+			return ERROR;
+		}
+	}
+## Filtrado por categoria con @PathVariable
+	@RequestMapping(value = "/juego/list/{idCategoria}/categoria", method = RequestMethod.GET)
+	public String listarPorCategoria(@PathVariable int idCategoria,
+			Model model) {
+		try {
+			Categoria categoria = catSvc.buscarPorId(idCategoria);
+			model.addAttribute(ATT_LISTA, categoria.getJuegos());
+
+			return CARGAR_TIPOS;
 		} catch (Exception e) {
 			model.addAttribute(ATT_ERROR, e);
 			return ERROR;
