@@ -2,7 +2,20 @@
 	@Controller  
 	@SessionAttributes({ LoginInterceptor.ATT_USER }) //Si es necesario
 # Tips
-	@RequestParam(required = false) String juegoModificado //RequestParam opcional
+## Redirecciones
+	private static final String LIST = "redirect:/juego/list";
+	private static final String SUCCESS = "forward:/";
+Redirect no guarda parámetros, pero se pueden pasar en la dirección
+## RequestParam opcional
+	@RequestParam(required = false) String juegoModificado
+## Paso de parametros
+	@RequestMapping(value = "/guardarAnalisis")
+	@RequestMapping(value = "/analisis/save")
+
+	href="${raiz}/borrarAnalisis?idAnalisis=${item.idAnalisis}"
+
+	href="${raiz}/${item.idAnalisis}/analisis/delete"
+
 # Ejemplos
 ## Uso de atributo de sesión para guardar un juego de un usuario
 	@RequestMapping(value = "{idJuego}/juego/usuario/save", method = RequestMethod.GET)
