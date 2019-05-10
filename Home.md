@@ -8,7 +8,7 @@
 
 ## MVC y Validaciones
 1. [Vista](https://github.com/franmolina/FranciscoMolina/wiki/JSP) (HTML5 y JavaScript)
-2. Controlador (jpa validator > DAO)
+2. [Controlador](https://github.com/franmolina/FranciscoMolina/wiki/Controladores) (jpa validator > DAO)
 3. Servicios ([@anotaciones](https://github.com/franmolina/FranciscoMolina/wiki/Anotaciones#serviceimpl))
 4. DAO ([@anotaciones](https://github.com/franmolina/FranciscoMolina/wiki/Anotaciones#daoimpl))  
    Modelo ([@anotaciones](https://github.com/franmolina/FranciscoMolina/wiki/Anotaciones#modeloimpl))
