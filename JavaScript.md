@@ -19,4 +19,4 @@
 		}
 	});
 	$('.hideText').css('width', $('.hideText').parent().width());
-
+[Código CSS](https://github.com/franmolina/FranciscoMolina/wiki/CSS#truncar-textos-por-ellipsis)
