@@ -7,7 +7,7 @@
 
 
 ## MVC y Validaciones
-1. [Vista](https://github.com/franmolina/FranciscoMolina/wiki/JSP) (HTML5, CSS, [JavaScript](https://github.com/franmolina/FranciscoMolina/wiki/JavaScript))
+1. [Vista](https://github.com/franmolina/FranciscoMolina/wiki/JSP) (HTML5, [CSS](https://github.com/franmolina/FranciscoMolina/wiki/CSS), [JavaScript](https://github.com/franmolina/FranciscoMolina/wiki/JavaScript))
 2. [Controlador](https://github.com/franmolina/FranciscoMolina/wiki/Controladores) (jpa validator > DAO)
 3. Servicios ([@anotaciones](https://github.com/franmolina/FranciscoMolina/wiki/Anotaciones#serviceimpl))
 4. DAO ([@anotaciones](https://github.com/franmolina/FranciscoMolina/wiki/Anotaciones#daoimpl) [HQL](https://github.com/franmolina/FranciscoMolina/wiki/Hibernate:-Consultas-HQL) [CRUD Rep.](https://github.com/franmolina/FranciscoMolina/wiki/Hibernate:-CRUD-Repository))  
