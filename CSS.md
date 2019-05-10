@@ -25,6 +25,8 @@
 	.hideText{
  	 max-width:200px;
 	}
+### Ejemplo de uso
+	<td align="center"><div class="iffyTip hideText">${item.comentario}</div></td>
 
 ## Mensaje de información
 	/* Mensaje de información */
