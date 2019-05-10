@@ -1,3 +1,5 @@
+# Importación de scripts desde JSP
+	<script src="${raiz}/js/misFunciones/tooltip.js"></script>
 # Confirmación de acción
 	<a 	href="${raiz}/${item.idJuego}/juego/delete"
 		onclick="return window.confirm('<spring:message code="accion.confirmar.borrar"/>')">
