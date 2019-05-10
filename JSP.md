@@ -19,3 +19,18 @@
 	</c:if>
 ## Ejemplo de uso con include
 	<jsp:include page="${raiz}/tiles/mensaje.jsp" />
+# Botones
+## Llamada a funciones (scripts)
+	<input type="submit" class="btn btn-default"
+		value="<spring:message code="accion.filtrar"/>" />
+
+	<input type="button" class="btn btn-default"
+		onclick="listar()"
+		value="<spring:message code="accion.limpiar"/>" />
+## Llamada a controladores
+	<input type="submit" class="btn btn-default"
+		value="<spring:message code="accion.filtrar"/>" />
+
+	<input type="button" class="btn btn-default"
+		onclick="window.location='${raiz}/juego/list'"
+		value="<spring:message code="accion.limpiar"/>" />
