@@ -10,7 +10,7 @@
 1. [Vista](https://github.com/franmolina/FranciscoMolina/wiki/JSP) (HTML5 y JavaScript)
 2. [Controlador](https://github.com/franmolina/FranciscoMolina/wiki/Controladores) (jpa validator > DAO)
 3. Servicios ([@anotaciones](https://github.com/franmolina/FranciscoMolina/wiki/Anotaciones#serviceimpl))
-4. DAO ([@anotaciones](https://github.com/franmolina/FranciscoMolina/wiki/Anotaciones#daoimpl))  
+4. DAO ([@anotaciones](https://github.com/franmolina/FranciscoMolina/wiki/Anotaciones#daoimpl) [HQL](https://github.com/franmolina/FranciscoMolina/wiki/Hibernate:-Consultas-HQL) [CRUD Rep.](https://github.com/franmolina/FranciscoMolina/wiki/Hibernate:-CRUD-Repository))  
    Modelo ([@anotaciones](https://github.com/franmolina/FranciscoMolina/wiki/Anotaciones#modeloimpl))
 5. [BBDD](https://github.com/franmolina/FranciscoMolina/wiki/BBDD-(MySQL))
 ## Enlaces
