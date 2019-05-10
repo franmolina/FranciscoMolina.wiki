@@ -1,5 +1,7 @@
 # Redirect inicial
      <c:redirect url="usuario/login"/>
+# Mensajes localizados
+	<spring:message code="juego.analisis" />
 # Comentarios
      <!-- Comentario HTML (Este comentario si se pasa al cliente) -->
      <%-- Comentario en JSP --%>
