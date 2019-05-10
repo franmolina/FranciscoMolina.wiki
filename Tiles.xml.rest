@@ -4,10 +4,10 @@
 	"-//Apache Software Foundation//DTD Tiles Configuration 2.0//EN"       
 	"http://tiles.apache.org/dtds/tiles-config_2_0.dtd">
 <tiles-definitions>
-	<definition name="baseLayout" template="/tiles/layout.jsp">
-		<put-attribute name="header" value="/tiles/header.jsp" />
-		<put-attribute name="body" value="" />
-		<put-attribute name="footer" value="/tiles/footer.jsp" />
+	<definition name="baseLayout" template="/tiles/layout.jsp">  
+		<put-attribute name="header" value="/tiles/header.jsp" />  
+		<put-attribute name="body" value="" />  
+		<put-attribute name="footer" value="/tiles/footer.jsp" />  
 	</definition>
 
     <definition name="error" extends="baseLayout">
