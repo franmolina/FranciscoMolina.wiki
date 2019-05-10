@@ -7,6 +7,8 @@
      <% /* Comentario en Java de una línea y otra linea, o muchas lineas */ %>
 # Ruta para las llamadas
      <c:set var = "raiz" value = "${pageContext.request.contextPath}"/>
+## Ejemplo de uso con enlace
+	<a class="nav-link" href="${raiz}/inicio"><spring:message code="accion.inicio" /></a>
 # Mensaje de información personalizado
 	<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core"%>
 	<c:if test="${not empty msg}">
