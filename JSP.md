@@ -9,6 +9,10 @@
      <c:set var = "raiz" value = "${pageContext.request.contextPath}"/>
 ## Ejemplo de uso con enlace
 	<a class="nav-link" href="${raiz}/inicio"><spring:message code="accion.inicio" /></a>
+## Enlace con @PathVariable
+	<a href="${raiz}/juego/list/${item.categoria.idCategoria}/categoria"> ${item.categoria.nombre}</a>
+## Enlace con @RequestParam
+	<a href="${raiz}/listarPorCategoria?idCategoria=${juego.categoria.idCategoria}">${juego.categoria.nombre}</a>
 # Mensaje de información personalizado
 	<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core"%>
 	<c:if test="${not empty msg}">
