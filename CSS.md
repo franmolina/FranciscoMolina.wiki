@@ -27,6 +27,7 @@
 	}
 ### Ejemplo de uso
 	<td align="center"><div class="iffyTip hideText">${item.comentario}</div></td>
+[Código JavaScript para el tooltip](https://github.com/franmolina/FranciscoMolina/wiki/JavaScript#tooltip-para-textos-con-ellipsis)
 
 ## Mensaje de información
 	/* Mensaje de información */
