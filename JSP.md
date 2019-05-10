@@ -17,3 +17,5 @@
 			${msg}
 		</div>
 	</c:if>
+## Ejemplo de uso con include
+	<jsp:include page="${raiz}/tiles/mensaje.jsp" />
