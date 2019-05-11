@@ -25,6 +25,7 @@
 * Windows > Perspective > GIT > Clone
 * Proyect > Team > Share Proyect > Commit and Push
 * [Añadir credenciales GIT en Eclipse](http://www.geo.uzh.ch/microsite/reproducible_research/post/rr-eclipse-git/)
+* [Usar GithubDesktop con GitLab con 2FA](https://itnext.io/how-to-use-github-desktop-with-gitlab-cd4d2de3d104)
 ## Debug
 * Debug > Show View > Expressions
 ## Javadocs
