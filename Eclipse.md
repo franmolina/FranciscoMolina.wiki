@@ -6,6 +6,7 @@
 * Rename: Alt + Shift + R
 * Comments: Ctrl + 7
 * Search: Ctrl + H (busca o reemplaza cualquier texto en el proyecto o workspace)
+* Buscar ficheros: Ctrl + Shift + R
 ### JavaDoc 
 * /** + Enter
 * {@link Class}
