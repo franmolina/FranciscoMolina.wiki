@@ -1,5 +1,7 @@
 # Eclipse
 ## Shortcuts
+* Buscar llamadas de un método: Ctrl + Shift + G
+* Comprobar valor: Ctrl + I
 * syso + Ctrl + SpaceBar
 * Format: Ctrl + Shift + F
 * Imports: Ctrl + Shift + O
@@ -9,6 +11,7 @@
 * Buscar ficheros: Ctrl + Shift + R
 ### JavaDoc 
 * /** + Enter
+* Ctrl + Alt + J
 * {@link Class}
 * {@code true}
 ## Config
