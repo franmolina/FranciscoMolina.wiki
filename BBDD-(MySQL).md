@@ -55,6 +55,7 @@ La relación puede ser **RESTRICT** (no se permtien eliminar valores referenciad
 
 # MySQL
 ## Instalación
+Instalar el servidor mysql y el workbench https://dev.mysql.com/downloads/installer/
 Workbench Community:
 1. Custom > MySQLServers
 2. App > WorkBench
