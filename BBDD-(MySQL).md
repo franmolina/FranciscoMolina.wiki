@@ -25,12 +25,15 @@ El formulario devuelve un String cuyo formato de fecha es yyyy-MM-dd.
 ### Mostrar una fecha
 	<fmt:formatDate value="${juego.fechaLanzamiento}" pattern="dd-MM-yyyy" />
 	<fmt:formatDate value="${item.fechaAlta}" pattern="dd-MM-yyyy HH:mm:ss" />
-### Uso de SimpleDateFormat
+### Uso de SimpleDateFormat (De Date a String)
 	java.util.Date dt = new java.util.Date();
 	java.text.SimpleDateFormat sdf = new java.text.SimpleDateFormat("yyyy-MM-dd HH:mm:ss");
 	String currentTime = sdf.format(dt);
-
-				
+### Uso de SimpleDateFormat (De String a Date)
+	String string = "January 2, 2010";
+	DateFormat format = new SimpleDateFormat("MMMM d, yyyy", Locale.ENGLISH);
+	Date date = format.parse(string);
+	System.out.println(date); // Sat Jan 02 00:00:00 GMT 2010			
 
 
 ## Claves primarias 
