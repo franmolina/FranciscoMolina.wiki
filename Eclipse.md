@@ -35,3 +35,16 @@
 ## Javadocs
 * [Añadir javaDocs mediante Maven (Hibernate, etc)](https://github.com/franmolina/FranciscoMolina/wiki/Maven#a%C3%B1adir-javadocs-mediante-maven)  
 * [Añadir javaDocs de otra forma (Hibernate)](http://milindapro.blogspot.com/2011/10/add-hibernate-javadoc-to-eclipse.html)
+## Configurar JDK
+-vm C:\Java\JDK\1.8\bin\javaw.exe
+## Configurar JAVA HOME
+Set the JAVA_HOME variable via the command line
+    setx -m JAVA_HOME "C:\Progra~1\Java\jdk1.8.0_XX"
+
+    If the path contains spaces, use the shortened path name.
+
+    Restart Command Prompt to reload the environment variables then use the following command to check the it's been added correctly. 
+
+    echo %JAVA_HOME%
+
+    You should see the path to your JDK (or JRE) installation. 
